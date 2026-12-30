@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "kokskukirin",
+  "version": "1.0.0",
+  "name": "KoksKukirin",
+  "environment": "client",
+  "entrypoints": { "client": ["pl.koks.kukirin.KoksKukirin"] },
+  "mixins": ["kokskukirin.mixins.json"],
+  "depends": { "fabricloader": ">=0.19.5", "minecraft": "~26.2", "fabric-api": "*" }
+}
